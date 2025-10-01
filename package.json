@@ -1,0 +1,28 @@
+{
+  "name": "pdf-splitting",
+  "version": "0.1.0",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@iarna/toml": "^2.2.5",
+    "pdf-lib": "^1.17.1"
+  },
+  "bin": {
+    "pdf-split": "index.ts"
+  },
+  "files": [
+    "index.ts",
+    "config.toml",
+    "mise.toml",
+    "package.json",
+    "bun.lock",
+    "tsconfig.json",
+    "README.md"
+  ]
+}

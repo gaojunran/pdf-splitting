@@ -1,0 +1,60 @@
+# 全局选项
+output_dir = "./out"
+output_name = "{{padZeroIndex}}-{{name}}.pdf"   # 支持 {{name}}, {{index}}, {{padZeroIndex}}
+overlap = true   # 自动推导 start 或 end 时，是否允许重叠
+offset = 2  # 全局页码偏移量
+
+rules = [
+  {name = "1.1 Logic", start = 1},
+  {name = "1.2 Set Theory", start = 1},
+  {name = "1.3 Set Functions", start = 6},
+  {name = "1.4 Discrete Probability Theory", start = 14},
+  {name = "1.5 The Relative Frequency of an Event and Equiprobable Probability Spaces", start = 21},
+  {name = "1.6 The Calculus of Discrete Probability Spaces", start = 26},
+  {name = "1.7 Independent Events", start = 30},
+  {name = "1.8 Conditional Probability and Baye’s Theorem", start = 35},
+  {name = "1.9 Chapter 1 Homework Exercises", start = 40},
+
+  {name = "2.1 The Addition and Multiplication Rules", start = 45},
+  {name = "2.2 The Definition of an Arrangement and r-Orderings", start = 53},
+  {name = "2.3 r-Permutations", start = 55},
+  {name = "2.4 r-Combinations", start = 58},
+  {name = "2.5 The Binomial Theorem and the Principal of Inclusion and Exclusion", start = 63},
+  {name = "2.6 The Multinomial Theorem and Ordered Partitions", start = 68},
+  {name = "2.7 r-Unorderings", start = 71},
+  {name = "2.8 Chapter 2 Homework Exercises", start = 74},
+
+  {name = "3.1 Partitions qua Equivalence Relations and Quotient Sets", start = 77},
+  {name = "3.2 Discrete Random Variables", start = 82},
+  {name = "3.3 The Histogram and The Cumulative Distribution Function", start = 88},
+  {name = "3.4 Transformations, Generating Functions, and the Law of the Unconscious Statistician or the Transformed Expected Value Rule", start = 90},
+  {name = "3.5 Discrete Random Vectors", start = 95},
+  {name = "3.6 The Expected Value E(X) and Variance V(X) of a Discrete Random Variable X", start = 98},
+  {name = "3.7 Independent Random Variables and the Coefficient of Correlation", start = 104},
+  {name = "3.8 Chebyshev’s Inequality", start = 111},
+  {name = "3.9 Chapter 3 Homework Exercises", start = 113},
+
+  {name = "4.1 Bernoulli Processes", start = 116},
+  {name = "4.2 The Binomial Random Variable B(n,p)", start = 118},
+  {name = "4.3 The Negative Binomial Random Variable Q(r,p)", start = 123},
+  {name = "4.4 The Geometric Random Variable G(p)", start = 129},
+  {name = "4.5 The Hypergeometric Random Variable H(M,N,k)", start = 132},
+  {name = "4.6 The Poisson Random Variable π(λ)", start = 139},
+  {name = "4.7 The Multinomial Random Variable M(n; xi; pi)", start = 145},
+  {name = "4.8 The Multivariate Hypergeometric Random Variable", start = 148},
+  {name = "4.9 Chapter 4 Homework Exercises", start = 149},
+
+  {name = "5.1 Naive Category Theory and the Category of Automata CA", start = 155},
+  {name = "5.2 Elementary Introduction to Graphs and Trees", start = 157},
+  {name = "5.3 Matrix Representations of Graphs", start = 161},
+  {name = "5.4 Stochastic Processes", start = 164},
+  {name = "5.5 Markov Processes and Markov Chains", start = 170},
+  {name = "5.6 Communication Classes of Markov Chains and Simple Random Walks", start = 178},
+  {name = "5.7 Random Walks on Finite Graphs", start = 182},
+  {name = "5.8 Regular Markov Chains and the Page Rank Algorithm", start = 187},
+  {name = "5.9 Chapter 5 Homework Exercises", start = 191},
+
+  {name = "6.1 Introduction", start = 194},
+  {name = "6.2 Finite Horizon Markov Decision Processes", start = 195},
+  {name = "6.3 Exercises", start = 197, end = 197}
+]
